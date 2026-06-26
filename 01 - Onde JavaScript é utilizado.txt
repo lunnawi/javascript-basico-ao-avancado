@@ -1,0 +1,108 @@
+Onde JavaScript é utilizado
+
+- interagir com html e css (DOM)
+- calcular, manipular e validar dados
+- pode ser utilizada como linguagem server-side (node.js)
+- linguagem base de grandes frameworks (react, angular, vue);
+
+
+---------------------------------------------------------------------------------------------------------------------
+
+Tipos de dados e operadores 02
+
+conhecer tipos de dados em js e também os operadores da linguagem
+
+o que são tipos de dados
+
+- a classificação/categoria de um dado;
+- dados são por exemplo: 13, 'olá', true;
+
+texto = string 
+boleanos - true ou false
+
+Os tipos de dados existentes no JavaScript são:
+
+- number (aritimético, special numbers):
+- string;
+- boolean (comparações, operadores lógicos);
+- empty values (null, undefined);
+
+---------------------------------------------------------------------------------------------------------------------
+
+Numbers 
+
+- obviamente este tipo trata de números;
+
+console.log(typeof 13);
+console.log(typeof 1.8);
+console.log(typeof -5);
+
+
+NUMBERS: aritmética
+
+- operação mais feita com os números em JS;
+- e o resultado da operação aritimética produz um novo Number;
+console.log(2 + 2);
+console.log(2 * 2 - 3);
+console.log(8 / 4);
+
+
+% = resto
+
+
+Special Numbers
+
+- considerados números, mas não funcionam como números;
+- infinity;
+- -infinity;
+- NaN (not a number);
+
+---------------------------------------------------------------------------------------------------------------------
+
+Strings 
+
+- string = texto
+console.log(typeof 'isso é uma string');
+console.log(typeof "Este é um texto também");
+console.log(typeof `e este também`);(template literals)
+
+
+Strings: detalhes mais técnicos
+
+A \ pode dar um 'escape' na string, e isso permite 'efeitos especiais';
+por exemplo: \ n pula uma linha
+console.log("Essa é uma stringe \n de duas linhas");
+
+Para inserir uma ' ou " devemos iniciar a stringe com a aspa inversa que desejamos inserir;
+
+o template lierals serve para computr valores também, ex:
+
+console.log(`a soma de 2 + 2 é ${2+2}`);
+concatenação é um processo de 'somar' strings, veja:
+
+console.log("salada " + "de " + "fruta");
+
+---------------------------------------------------------------------------------------------------------------------
+
+Booleans 
+
+Serve para guardar um valor de uma comparalçao, por exemplo:
+
+- os nicos valores possíveis são:
+
+True (verdadeiro)
+false (falso)
+
+console.log(5 > 2);
+console.log(3 > 10);
+
+
+BOOLEANS: Comparações
+
+- maior que: >
+- menor que: <
+- maior ou igual: >=
+- igual: =
+- diferente: !=
+- idêntico ==
+

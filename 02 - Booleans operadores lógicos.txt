@@ -1,0 +1,54 @@
+Booleans: operadores lógicos
+
+- por meio de uma comparação resultam em um boolean
+- && - and -> para ser true, os dois 'lados' da comparação precisam ser true
+- || - or -> para ser t rue, basta um dos 'lados' da comparação ser true
+
+" - not -> inverter os valores (true vira false);
+
+console.log(true && true);
+console.log(true && false);
+console.log(false || false);
+console.log(!true);
+
+---------------------------------------------------------------------------------------------------------------------
+
+Booleans: operador ternário
+
+- faz um comparativo em apenas uma linha de código;
+- console.log(true ? 1:2);
+- console.log(false / 'falso' :'verdadeiro');
+- não é muito utilizado e pode deixar o código complicado de ler
+
+---------------------------------------------------------------------------------------------------------------------
+
+Empty Values
+
+- temos duas palavras reservadas da linguagem que servem para estes casos:
+- undefined e null;
+- sempre que você se deparar com estas palavras, o js quer dizer que os valores não existem
+
+---------------------------------------------------------------------------------------------------------------------
+
+Conversão de tipo automático
+
+- O JS em determinadas operações, converte silenciosamente o tipo do resultado final da operação, veja:
+
+console.log(5 * null) // 0
+console.log("5" - 3) // 2
+console.log("5"  + 1) // 51
+
+---------------------------------------------------------------------------------------------------------------------
+
+Exercício 01
+- escreva 3 valores em string em um arquivo e exiba no navegador com o console.log();
+- com aspas duplas, simples e template literals;
+
+
+- operação que emita nan no console do navegador;
+
+---------------------------------------------------------------------------------------------------------------------
+
+
+
+
